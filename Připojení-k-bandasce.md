@@ -4,6 +4,7 @@ Pro přihlášení se k „bandasce“ je nutné vytvořit „ssh“ tunel. Pro 
 
 vzor volání pro vytvoření tunelu je 
 plink -N -L 127.0.0.240:8888:127.0.0.1:8888 -P 22 [bandaska@bandaska.nkp.cz](mailto:bandaska@bandaska.nkp.cz)
+![image](https://user-images.githubusercontent.com/73490378/182430782-9c383342-2f77-4765-aa93-ba869856cb00.png)
 
 takže pak připojení je na lokálním počítači kde byl spuštěn plink.exe se připojujme na 127.0.0.240:8888 viz obrázek
 
