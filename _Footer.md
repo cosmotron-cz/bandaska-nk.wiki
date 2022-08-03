@@ -1,1 +1,1 @@
-hjjjhhjjkjk
+[Home](https://github.com/cosmotron-cz/bandaska-nk/wiki)
