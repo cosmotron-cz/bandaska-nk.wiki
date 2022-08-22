@@ -3,13 +3,14 @@ Změna nebo reset hesla do bandasky
 Pro přihlášení se k správě uživatelů je nutné vytvořit „ssh“ tunel. Pro tento tunel je login „bandaska“ a heslo které se k Vám dostane jinou cestou ( sms, telefonicky, … ). Tento login a heslo jsou jen pro vytvoření tunelu a je společný pro všechny kdo jej budou používat. Technicky je možné tunel vytvořit různými programy nebo technikami. Zde uvedeme vzor pro OS Windows a free program plink.exe. 
 
 vzor volání pro vytvoření tunelu je 
-plink -N -L 127.0.0.240:9090:127.0.0.1:9090 -P 22 [bandaska@bandaska.nkp.cz](mailto:bandaska@bandaska.nkp.cz)
-takže pak připojení je na lokálním počítači kde byl spuštěn plink se připojujme na 127.0.0.240:9090 viz obrázek
+plink -N -L 9090:127.0.0.1:9090 -P 22 [bandaska@bandaska.nkp.cz](mailto:bandaska@bandaska.nkp.cz)
+takže pak připojení je na lokálním počítači kde byl spuštěn plink se připojujme na 127.0.0.1:9090 viz obrázek
 
-![image](https://user-images.githubusercontent.com/73490378/182616660-9e14f990-6e1c-4d17-8350-14835dd0d463.png)
+![image](https://user-images.githubusercontent.com/73490378/185914855-cd0355bd-e2ff-43e8-a24c-94efc4992476.png)
+
 
 Změna hesla :
-po aktivaci tunelu otevřeme url  http://127.0.0.240:9090/realms/Bandaska/account/?referrer=security-admin-console&referrer_uri=http%3A%2F%2F127.0.0.240%3A9090%2Fauth%2Fadmin%2FBandaska%2Fconsole%2F%23%2Fforbidden#/security/signingin
+po aktivaci tunelu otevřeme url  http://127.0.0.1:9090/realms/Bandaska/account/?referrer=security-admin-console&referrer_uri=http%3A%2F%2F127.0.0.240%3A9090%2Fauth%2Fadmin%2FBandaska%2Fconsole%2F%23%2Fforbidden#/security/signingin
 
 Následně se zobrazí standardní přihlašovací stránka a je nutné se přihlásit korektním loginem (Username) a heslem.
 
@@ -62,6 +63,6 @@ Po zadání nového hesla korektně se zobrazí informace o provedené změně.
 ![image](https://user-images.githubusercontent.com/73490378/182617851-ca273f84-4bd9-4896-b447-9b9560a44910.png)
 
 
-Doporučuji obratem ověřit správnou změnu hesla na url http://127.0.0.240:9090/realms/Bandaska/account/#/
+Doporučuji obratem ověřit správnou změnu hesla na url http://127.0.0.1:9090/realms/Bandaska/account/#/
 
 V případě problémů kontaktovat správce „bandasky“  na emailu bandaska@cosmotron.cz
