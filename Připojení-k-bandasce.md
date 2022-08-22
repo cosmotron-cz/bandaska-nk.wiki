@@ -20,4 +20,5 @@ Pro připojení ke správě uživatelů je nutný další tunel který se vytvo�
 plink -N -L 9090:127.0.0.1:9090 -P 22 [bandaska@bandaska.nkp.cz](mailto:bandaska@bandaska.nkp.cz)
 takže pak připojení je na lokálním počítači kde byl spuštěn plink se připojujme na 127.0.0.1:9090 viz obrázek
 
-![image](https://user-images.githubusercontent.com/73490378/182431683-37905625-b952-48cc-9408-9eb1c1b38adb.png)
+![image](https://user-images.githubusercontent.com/73490378/185913846-5428e8ca-69c3-4891-bc4e-12c4a96cbe02.png)
+
