@@ -10,7 +10,7 @@ takže pak připojení je na lokálním počítači kde byl spuštěn plink se p
 
 
 Změna hesla :
-po aktivaci tunelu otevřeme url  http://127.0.0.1:9090/realms/Bandaska/account/?referrer=security-admin-console&referrer_uri=http%3A%2F%2F127.0.0.240%3A9090%2Fauth%2Fadmin%2FBandaska%2Fconsole%2F%23%2Fforbidden#/security/signingin
+po aktivaci tunelu otevřeme url  http://127.0.0.1:9090/realms/Bandaska/account/?referrer=security-admin-console&referrer_uri=http%3A%2F%2F127.0.0.1%3A9090%2Fauth%2Fadmin%2FBandaska%2Fconsole%2F%23%2Fforbidden#/security/signingin
 
 Následně se zobrazí standardní přihlašovací stránka a je nutné se přihlásit korektním loginem (Username) a heslem.
 
@@ -29,9 +29,9 @@ Po zadání nového hesla se aktualizuje a je jej možné použít pro další p
 Zapomenuté heslo
 Vyžaduje aby byla zadaná korektní e-mail adresa u uživatele. Otevřeme url: 
 Odkaz vede přímo na stránku „Zapomněli jste heslo"
-http://127.0.0.240:9090/realms/Bandaska/login-actions/reset-credentials?client_id=account-console
+http://127.0.0.1:9090/realms/Bandaska/login-actions/reset-credentials?client_id=account-console
 Odkaz vede na standardní stránku pro přihlášení kde je nabídka „Zapomenuté heslo?“
-http://127.0.0.240:9090/realms/Bandaska/protocol/openid-connect/auth?client_id=account-console&redirect_uri=http%3A%2F%2F127.0.0.240%3A9090%2Frealms%2FBandaska%2Faccount%2F%23%2F&state=617bb424-89c9-453b-84b4-942a5f788068&response_mode=fragment&response_type=code&scope=openid&nonce=ea17911d-a538-4327-81a4-99701de44896&code_challenge=txtUqtxEudlE0SzRW1U_anMv8PjbyhEs0WGeVAP9T8Y&code_challenge_method=S256
+http://127.0.0.1:9090/realms/Bandaska/protocol/openid-connect/auth?client_id=account-console&redirect_uri=http%3A%2F%2F127.0.0.1%3A9090%2Frealms%2FBandaska%2Faccount%2F%23%2F&state=617bb424-89c9-453b-84b4-942a5f788068&response_mode=fragment&response_type=code&scope=openid&nonce=ea17911d-a538-4327-81a4-99701de44896&code_challenge=txtUqtxEudlE0SzRW1U_anMv8PjbyhEs0WGeVAP9T8Y&code_challenge_method=S256
 
 Po otevření uvedeného odkazu se zobrazí standardní přihlašovací stránka kde je i odkaz
 „Zapomenuté heslo?“ ( označené červeně )
