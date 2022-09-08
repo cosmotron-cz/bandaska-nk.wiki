@@ -1,5 +1,3 @@
-# Připojení k bandasce
-
 Pro přihlášení se k „bandasce“ je nutné vytvořit „ssh“ tunel. Pro tento tunel je login „bandaska“ a heslo, které se k Vám dostane jinou cestou (sms, telefonicky… ). Tento login (a heslo) je jen pro vytvoření tunelu a je společný pro všechny (organizace, knihovníky), kdo jej budou používat. Technicky je možné tunel vytvořit různými programy nebo technikami. Zde uvedeme vzor pro OS Windows a free program plink.exe. 
 
 vzor volání pro vytvoření tunelu je 
