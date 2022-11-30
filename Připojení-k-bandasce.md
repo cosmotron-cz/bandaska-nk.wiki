@@ -1,14 +1,19 @@
-Pro přihlášení se k „bandasce“ je nutné vytvořit „ssh“ tunel. Pro tento tunel je login „bandaska“ a heslo, které se k Vám dostane jinou cestou (sms, telefonicky… ). Tento login (a heslo) je jen pro vytvoření tunelu a je společný pro všechny (organizace, knihovníky), kdo jej budou používat. Technicky je možné tunel vytvořit různými programy nebo technikami. Zde uvedeme vzor pro OS Windows a free program plink.exe. 
+Pro přihlášení se k „bandasce“ je nutné vytvořit „ssh“ tunel. Pro tento tunel je login „bandaska“ a heslo, které se k Vám dostane jinou cestou (sms, telefonicky… ). Tento login (a heslo) je jen pro vytvoření tunelu a je společný pro všechny (organizace, knihovníky), kdo jej budou používat. Technicky je možné tunel vytvořit různými programy nebo technikami. 
 
-vzor volání pro vytvoření tunelu je 
-plink -N -L 8888:127.0.0.1:8888 -P 22 [bandaska@bandaska.nkp.cz](mailto:bandaska@bandaska.nkp.cz)
+**Pro OS Windows lze použít volně dostupný program plink.exe. Příklad volání pro vytvoření tunelu:**
 
-![image](https://user-images.githubusercontent.com/73490378/185912948-dc081e46-60b1-478d-baaf-07f632bf8086.png)
+`plink -N -L 8888:127.0.0.1:8888 bandaska@bandaska.nkp.cz`
 
-připojení je pak na lokálním počítači, kde byl spuštěn plink.exe, na 127.0.0.1:8888 (viz obrázek)
+![obrazek](https://user-images.githubusercontent.com/99790649/204805200-457121e1-a987-47fa-adec-fa854b37eedd.png)
+
+**Příklad volání pro OS Linux:**
+
+`ssh -N -L 8888:127.0.0.1:8888 bandaska@bandaska.nkp.cz`
+
+
+Na lokálním počítači se pak z39.50 klient připojuje na 127.0.0.1:8888: 
 
 ![image](https://user-images.githubusercontent.com/73490378/185913272-c7ad28f4-b6fd-4f01-a83e-765a9ae6dd7c.png)
 
-
-Pro demonstraci připojení byl použit standardní yaz-client.exe. Z3950, který je použitý pro „bandasku“ sice reaguje na search, scan atd. Plně funkční je ale jen pro extendService (insert a update), pro ostatní příkazy jen na „pevně naprogramovaná“ data, tzn. pouze na ověření funkčnosti.
+Pro demonstraci připojení byl použit standardní yaz-client.exe. Z3950, který je použitý pro bandasku, sice reaguje na search, scan atd. Plně funkční je ale jen pro insert a update (extendService). Pro ostatní příkazy jen na „pevně naprogramovaná“ data, tzn. pouze na ověření funkčnosti.
 
