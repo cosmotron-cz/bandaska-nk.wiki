@@ -4,7 +4,7 @@ Bandaska přijímá záznamy v MARC21.
 
 ### Znaková sada
 
-Je podrováno UTF-8 kódování.
+Je podporováno UTF-8 kódování.
 
 ### Povolené typy záznamů
 
