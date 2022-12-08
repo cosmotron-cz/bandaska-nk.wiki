@@ -51,3 +51,49 @@ Je podporováno UTF-8 kódování.
 678 0  $a Bájný duch vyskytující se v oblasti Krkonoš
 906    $a za20160126 $b batch
 </pre>
+
+### Příklad odeslání návrhu nové autority
+
+K odeslání použijeme YAZ klienta (https://www.indexdata.com/resources/software/yaz):
+<pre>
+yaz-client.exe -a apdu.log
+
+Z> authentication login pwd
+Authentication set to User (login), Pass (pwd)
+
+Z> open tcp:127.0.0.1:8888
+Connecting...OK.
+Sent initrequest.
+Connection accepted by v3 target.
+ID     : 06/81
+Name   : Cosmotron Bohemia s.r.o/GFS/YAZ
+Version: 4.2022/5.31.0 68aec05a20d4056c4658faa272253fa7bac751fb
+Options: search present delSet triggerResourceCtrl scan sort extendedServices namedResultSets
+
+Z> update insert new &lt;nazev_souboru_se_zaznamem_v_iso_formatu
+Got extended services response
+Status: done
+</pre>
+
+
+### Příklad odeslání návrhu na opravu autority
+
+<pre>
+yaz-client.exe -a apdu.log
+
+Z> authentication login pwd
+Authentication set to User (login), Pass (pwd)
+
+Z> open tcp:127.0.0.1:8888
+Connecting...OK.
+Sent initrequest.
+Connection accepted by v3 target.
+ID     : 06/81
+Name   : Cosmotron Bohemia s.r.o/GFS/YAZ
+Version: 4.2022/5.31.0 68aec05a20d4056c4658faa272253fa7bac751fb
+Options: search present delSet triggerResourceCtrl scan sort extendedServices namedResultSets
+
+Z> update replace id_zaznamu_v_NK &lt;nazev_souboru_se_zaznamem_v_iso_formatu
+Got extended services response
+Status: done
+</pre>
