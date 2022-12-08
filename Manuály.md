@@ -6,4 +6,4 @@ Dostupné manuály:
 
 * [Změna nebo reset hesla do bandasky](https://github.com/cosmotron-cz/bandaska-nk/wiki/Zm%C4%9Bna-nebo-reset-hesla-do-bandasky)
 
-                        
+* [Formát záznamů, kontroly a příklady](https://github.com/cosmotron-cz/bandaska-nk/wiki/Form%C3%A1t-z%C3%A1znam%C5%AF,-kontroly-a-p%C5%99%C3%ADklady)
