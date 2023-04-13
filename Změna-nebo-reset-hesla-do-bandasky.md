@@ -8,7 +8,11 @@ Pro přihlášení se ke správě uživatelů je nutné vytvořit ssh tunel, pod
 
 `ssh -N -L 9090:127.0.0.1:9090 bandaska@bandaska.nkp.cz`
 
-Na lokálním počítači se pak připojujeme na 127.0.0.1:9090. Místo IP 127.0.0.1 lze použít např. 127.0.0.240.
+Na lokálním počítači se pak připojujeme na 127.0.0.1:9090. 
+
+Místo IP 127.0.0.1 lze použít např. 127.0.0.240. Pak by tunel ve windows verzi vypadal takto:
+
+`plink -N -L 127.0.0.240:9090:127.0.0.1:9090 bandaska@bandaska.nkp.cz`
 
 **Změna hesla**
 
