@@ -1,23 +1,7 @@
-Pro přihlášení se ke správě uživatelů je nutné vytvořit ssh tunel, podobně jako pro připojení k bandasce. Pro tento tunel je login „bandaska“ a heslo, které se k Vám dostane jinou cestou (sms, telefonicky). Tento login a heslo jsou jen pro vytvoření tunelu a je společný pro všechny, kdo jej budou používat. Technicky je možné tunel vytvořit různými programy nebo technikami. 
-
-**Pro OS Windows lze použít volně dostupný program plink.exe. Příklad volání pro vytvoření tunelu:**
-
-`plink -N -L 9090:127.0.0.1:9090 bandaska@bandaska.nkp.cz`
-
-**Příklad volání pro OS Linux:**
-
-`ssh -N -L 9090:127.0.0.1:9090 bandaska@bandaska.nkp.cz`
-
-Na lokálním počítači se pak připojujeme na 127.0.0.1:9090. 
-
-Místo IP 127.0.0.1 lze použít např. 127.0.0.240. Pak by tunel ve windows verzi vypadal takto:
-
-`plink -N -L 127.0.0.240:9090:127.0.0.1:9090 bandaska@bandaska.nkp.cz`
-
 **Změna hesla**
 
 Otevřeme URL:  
-http://127.0.0.1:9090/realms/Bandaska/account/?referrer=security-admin-console&referrer_uri=http%3A%2F%2F127.0.0.1%3A9090%2Fauth%2Fadmin%2FBandaska%2Fconsole%2F%23%2Fforbidden#/security/signingin
+https://bandaska.nkp.cz/realms/Bandaska/account/?referrer=security-admin-console&referrer_uri=http%3A%2F%2F127.0.0.1%3A9090%2Fauth%2Fadmin%2FBandaska%2Fconsole%2F%23%2Fforbidden#/security/signingin
 
 Zobrazí se přihlašovací stránka a je nutné se přihlásit svým uživatelským jménem a heslem.
 
@@ -39,7 +23,7 @@ Vyžaduje, aby byla zadaná korektní mailová adresa u uživatele.
 
 Pro změnu hesla otevřeme URL:
 
-http://127.0.0.1:9090/realms/Bandaska/login-actions/reset-credentials?client_id=account-console
+https://bandaska.nkp.cz/realms/Bandaska/login-actions/reset-credentials?client_id=account-console
 
 Případně můžeme kliknout na "Zapomenuté heslo?" v přihlašovacím dialogu:
 
